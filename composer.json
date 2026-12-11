@@ -1,12 +1,14 @@
 {
-    "name": "uams-web/statamic-addon-template",
-    "description": "Starting point for UAMS Statamic add-ons. Replace this description when you start an add-on from it.",
+    "name": "uams-web/aether-proofreading",
+    "description": "Grammar and spell checking for Statamic Bard fields, run in the browser with Harper.",
     "keywords": [
         "statamic",
-        "statamic-addon"
+        "statamic-addon",
+        "bard",
+        "proofreading"
     ],
     "type": "statamic-addon",
-    "homepage": "https://github.com/UAMS-Web/statamic-addon-template",
+    "homepage": "https://github.com/UAMS-Web/aether-proofreading",
     "authors": [
         {
             "name": "UAMS Web Services"
@@ -17,27 +19,27 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/UAMS-Web/statamic-addon-template/issues",
-        "source": "https://github.com/UAMS-Web/statamic-addon-template"
+        "issues": "https://github.com/UAMS-Web/aether-proofreading/issues",
+        "source": "https://github.com/UAMS-Web/aether-proofreading"
     },
     "autoload": {
         "psr-4": {
-            "UAMSWeb\\AddonTemplate\\": "src/"
+            "UAMSWeb\\Aether\\Proofreading\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "UAMSWeb\\AddonTemplate\\Tests\\": "tests/"
+            "UAMSWeb\\Aether\\Proofreading\\Tests\\": "tests/"
         }
     },
     "extra": {
         "statamic": {
-            "name": "Statamic Addon Template",
-            "description": "Replace this description when you start an add-on from the template."
+            "name": "Aether Proofreading",
+            "description": "Grammar and spell checking for Statamic Bard fields, run in the browser with Harper."
         },
         "laravel": {
             "providers": [
-                "UAMSWeb\\AddonTemplate\\ServiceProvider"
+                "UAMSWeb\\Aether\\Proofreading\\ServiceProvider"
             ]
         },
         "composer-exit-on-patch-failure": true
@@ -78,6 +80,13 @@
             "cweagans/composer-patches": true,
             "pestphp/pest-plugin": true,
             "pixelfear/composer-dist-plugin": true
+        },
+        "audit": {
+            "ignore": {
+                "PKSA-kv8k-d3mm-75t4": "statamic/cms held at 6.43.x per the repo decision on UAMS-Web/uams-statamic#1523; revisit when the hold lifts",
+                "PKSA-v1vr-p72f-gw6g": "statamic/cms held at 6.43.x per the repo decision on UAMS-Web/uams-statamic#1523; revisit when the hold lifts",
+                "PKSA-qprb-cyvr-r8ds": "statamic/cms held at 6.43.x per the repo decision on UAMS-Web/uams-statamic#1523; revisit when the hold lifts"
+            }
         }
     },
     "scripts": {
