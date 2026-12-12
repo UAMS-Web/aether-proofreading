@@ -1,1 +1,9 @@
-/* Control Panel styles for the add-on. Empty until the first component needs one. */
+.aether-proofreading p:not(:empty) {
+    margin-block: 0.5rem;
+    font-weight: 600;
+}
+
+.aether-proofreading ul:not(:empty) {
+    padding-inline-start: 1.5rem;
+    list-style: disc;
+}

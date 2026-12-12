@@ -7,6 +7,9 @@ import statamic from '@statamic/cms/vite-plugin'
 // writes to find the hashed files. The output is committed, because a Composer install does
 // not run npm.
 export default defineConfig({
+    // Statamic serves these files from the host's published add-on directory.
+    base: './',
+    worker: { format: 'es' },
     plugins: [
         statamic(),
         laravel({
