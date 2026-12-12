@@ -1,20 +1,11 @@
-One entry per symptom, as you meet it: the message or behavior, its cause, and the fix.
+## Nothing appears below the field
 
-- [A symptom as the reader meets it](#a-symptom-as-the-reader-meets-it)
-- [Fixed](#fixed)
+Check that the field is editable and its blueprint sets `aether_proofreading: true` as a YAML boolean. Add a sentence to run the check. Empty fields show no message.
 
-## A symptom as the reader meets it
+## Proofreading is unavailable
 
-The page does <what the reader sees>, and the log holds:
+Open the entry again and retry. If the problem continues, verify the add-on assets were published by running `php artisan vendor:publish --tag=aether-proofreading --force` from the Statamic project. Check the browser console for a failed worker or WebAssembly load.
 
-```text
-local.ERROR: <the exact message>
-```
+## No suggestions appear for a sentence
 
-**Cause:** <why it happens.>
-
-**Fix:** <what to change.>
-
-## Fixed
-
-Problems fixed in a release stay here, with the release that fixed them, instead of being deleted.
+Try the known repeated-word example in the [walkthrough](Walkthrough.md). Harper checks English and may leave some wording alone.

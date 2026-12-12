@@ -8,6 +8,12 @@ PHP 8.4 or later and Statamic 6.35 or later.
 
 ## Installation
 
+From your Statamic project, install the release with Composer:
+
+```bash
+composer require uams-web/aether-proofreading
+```
+
 For local development, [connect the checkout to a Statamic host](docs/DEVELOPMENT.md) and require its development version from that host:
 
 ```bash
@@ -28,6 +34,8 @@ Add `aether_proofreading: true` to a Bard field in its blueprint. For example:
 ```
 
 Proofreading is off by default. An enabled field loads the checker when it contains text. The dictionary and worker are served from the site's published add-on assets. The browser checks the text locally. Multiple enabled fields share the same worker. Authors correct findings by hand.
+
+See the [wiki](https://github.com/UAMS-Web/aether-proofreading/wiki) for setup and troubleshooting.
 
 ## Development
 

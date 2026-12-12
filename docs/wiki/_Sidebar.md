@@ -7,7 +7,7 @@
 
 **Guides**
 
-- [Task guide](Task-guide.md)
+- [Enable proofreading on another field](Task-guide.md)
 
 **Troubleshooting**
 
@@ -16,10 +16,7 @@
 **Reference**
 
 - [Reference](Reference.md)
-- [README](https://github.com/UAMS-Web/aether-proofreading#readme)
 
 **Project**
 
 - [Project](Project.md)
-- [Report a problem](https://github.com/UAMS-Web/aether-proofreading/issues)
-- [Releases](https://github.com/UAMS-Web/aether-proofreading/releases)
