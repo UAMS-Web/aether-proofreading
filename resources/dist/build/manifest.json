@@ -1,6 +1,6 @@
 {
   "resources/css/cp.css": {
-    "file": "assets/cp-B_SY1GJM.css",
+    "file": "assets/cp-BmVr-avi.css",
     "name": "cp",
     "names": [
       "cp.css"
@@ -9,9 +9,23 @@
     "isEntry": true
   },
   "resources/js/cp.js": {
-    "file": "assets/cp-D_VOsyUb.js",
+    "file": "assets/cp-CNh4WnkJ.js",
     "name": "cp",
     "src": "resources/js/cp.js",
-    "isEntry": true
+    "isEntry": true,
+    "assets": [
+      "assets/harper-worker-CKNuhptu.js"
+    ]
+  },
+  "_worker_assets/harper-worker-CKNuhptu.js": {
+    "src": "resources/js/harper-worker.js",
+    "file": "assets/harper-worker-CKNuhptu.js",
+    "assets": [
+      "assets/harper_wasm_bg-BnO2gAsz.wasm"
+    ],
+    "isWorkerEntry": true,
+    "name": "harper-worker",
+    "isDynamicEntry": false,
+    "isWorker": true
   }
 }

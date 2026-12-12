@@ -86,3 +86,11 @@ The add-on's dev patches for `pestphp/pest-plugin-mutate` must not touch the hos
 ## Platforms
 
 The procedure above was measured on Windows 11 with PHP 8.4 for `statamic-multisite-forms`. The host would be created the same way under Herd on a Mac; whether the path repository symlinks there is expected but not measured. Record what you measure on each platform here.
+
+## Browser check for proofreading
+
+In a disposable local Statamic site, create an entry with two empty Bard fields. In order, set `aether_proofreading: true` on the first and keep the default on the second. Turn off autosave for this fixture. Install the package and publish its assets. Provide the entry edit URL in `PROOFREADING_TEST_ENTRY` and the test editor's credentials in `PROOFREADING_TEST_EMAIL` and `PROOFREADING_TEST_PASSWORD`.
+
+From the add-on checkout, run `npx playwright install chromium` and `npm run test:browser`. To use an installed Google Chrome instead, set `PROOFREADING_TEST_CHANNEL=chrome`. The test types synthetic text into both fields, checks for a real suggestion and inspects the requests made during proofreading.
+
+For the UAMS Statamic check, configure the opted-in field with the `bts_attributes` toolbar button and use the host's report-only Content Security Policy. Set `PROOFREADING_TEST_UAMS=1` to check the policy header and apply the host's paragraph ID attribute with proofreading enabled.

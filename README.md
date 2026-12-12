@@ -1,17 +1,34 @@
 # Aether Proofreading
 
-Grammar and spell checking for Statamic Bard fields, run in the browser with [Harper](https://writewithharper.com/). The add-on is at the start of its life: this repository holds the set-up from the add-on template and no feature yet (`UAMS-Web/aether-proofreading#1`).
+Harper checks English spelling and grammar as an author types in a Bard field. Suggestions appear below the field. Authors keep control of the saved text.
 
 ## Requirements
 
-PHP 8.4 or later and Statamic 6.35 or later, matching `composer.json`.
+PHP 8.4 or later and Statamic 6.35 or later.
 
 ## Installation
 
+For local development, [connect the checkout to a Statamic host](docs/DEVELOPMENT.md) and require its development version from that host:
+
 ```bash
-composer require uams-web/aether-proofreading
+composer require uams-web/aether-proofreading:@dev
 ```
+
+## Enable a field
+
+Add `aether_proofreading: true` to a Bard field in its blueprint. For example:
+
+```yaml
+-
+  handle: introduction
+  field:
+    type: bard
+    display: Introduction
+    aether_proofreading: true
+```
+
+Proofreading is off by default. An enabled field loads the checker when it contains text. The dictionary and worker are served from the site's published add-on assets. The browser checks the text locally. Multiple enabled fields share the same worker. Authors correct findings by hand.
 
 ## Development
 
-[`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) covers developing against a host application, and [`docs/SUBMISSION.md`](docs/SUBMISSION.md) the Packagist and Marketplace checklist. `composer ci` runs the add-on's own gate.
+Run `composer install`, then `npm ci`. Run `composer ci` and `npm run test:scripts` to check the package. The [submission checklist](docs/SUBMISSION.md) covers release and publication.
