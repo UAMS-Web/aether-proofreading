@@ -1,26 +1,22 @@
-Aether Proofreading adds grammar and spell checking to Statamic Bard fields, for the editors who write in the Control Panel.
-
-This wiki holds the documentation: a walkthrough, task guides by role, the reference, and troubleshooting. The [README](https://github.com/UAMS-Web/aether-proofreading#readme) keeps an overview, the requirements and installation.
-
-The pages in this folder are skeletons, one per page shape the `github-wiki` skill describes. Copy each, fill it in, rename it for its subject, and keep Home, the sidebar and the footer listing the same pages under the same labels.
+Aether Proofreading shows English spelling and grammar suggestions below opted-in Bard fields in the Statamic Control Panel. The browser checks the text locally.
 
 ## Getting started
 
-- [Installation (README)](https://github.com/UAMS-Web/aether-proofreading#installation): add the package to a Statamic install.
-- [Walkthrough](Walkthrough.md): a first use of the add-on, from nothing to a visible result.
+- [Installation (README)](https://github.com/UAMS-Web/aether-proofreading#installation) covers the package requirements and installation.
+- [Walkthrough](Walkthrough.md) shows how to enable proofreading and see a suggestion.
 
 ## Guides
 
-- [Task guide](Task-guide.md): one task, the steps, and the reference it used.
+- [Enable proofreading on another field](Task-guide.md) explains how to choose which fields use the checker.
 
 ## Troubleshooting
 
-- [Troubleshooting](Troubleshooting.md): one entry per symptom, with its cause and fix.
+- [Troubleshooting](Troubleshooting.md) helps when suggestions are missing or proofreading is unavailable.
 
 ## Reference
 
-- [Reference](Reference.md): every setting, tag, command or permission of one area.
+- [Reference](Reference.md) lists the Bard field setting and the messages shown in the editor.
 
 ## Project
 
-- [Project](Project.md): where the add-on is developed and how to report a problem.
+- [Project](Project.md) links to the source, issue tracker, and releases.

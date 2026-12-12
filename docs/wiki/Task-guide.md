@@ -1,10 +1,8 @@
-<The situation, in a sentence.>
+Proofreading is set one Bard field at a time. Choose fields where editors write English prose.
 
-## Steps
+1. Find the next Bard field in its blueprint.
+2. Add `aether_proofreading: true` under that field's `field` settings.
+3. Open an entry that uses the blueprint. Enter a test sentence in the enabled field and look for the suggestion list below it.
+4. Remove the setting or set it to `false` to turn proofreading off for that field.
 
-1. <An action.>
-2. <The next action.>
-
-## Reference
-
-- [Reference](Reference.md): <every setting this guide used>.
+See [Reference](Reference.md) for the exact setting.

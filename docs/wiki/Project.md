@@ -1,4 +1,3 @@
-Where the add-on is developed and how to report a problem.
-
+- [Source code](https://github.com/UAMS-Web/aether-proofreading)
 - [Report a problem](https://github.com/UAMS-Web/aether-proofreading/issues)
 - [Releases](https://github.com/UAMS-Web/aether-proofreading/releases)
