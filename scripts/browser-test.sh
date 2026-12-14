@@ -8,6 +8,8 @@
 # Chromium browser (`npx playwright install chromium`).
 #
 # Usage: bash scripts/browser-test.sh
+#
+# Verified on the `ubuntu-24.04` runner. Windows and macOS are not yet measured.
 
 set -euo pipefail
 
@@ -30,7 +32,16 @@ cleanup() {
 }
 trap cleanup EXIT
 
-# The same statamic/cms release this checkout is locked to, so a new release cannot change the result
+# Stop before building anything if something already answers on the port: the test would send the
+# editor's password to it.
+port=8000
+if curl --silent --output /dev/null "http://127.0.0.1:$port/"; then
+    echo "Port $port on 127.0.0.1 is already in use." >&2
+    exit 1
+fi
+
+# The same statamic/cms release this checkout is locked to, so a new Statamic release cannot change the
+# result. The site skeleton and the other packages resolve afresh on each run.
 cms=$(jq -r '.["packages"][] | select(.name == "statamic/cms") | .version' composer.lock)
 cms=${cms#v}
 
@@ -84,7 +95,6 @@ mkdir -p users
 printf 'name: Editor\nsuper: true\npassword: %s\n' "$password" > "users/$email.yaml"
 php please stache:clear
 
-port=8000
 PHP_CLI_SERVER_WORKERS=4 php artisan serve --host=127.0.0.1 --port="$port" --no-reload > "$work/server.log" 2>&1 &
 server=$!
 curl --silent --show-error --fail --retry 30 --retry-delay 1 --retry-connrefused \
