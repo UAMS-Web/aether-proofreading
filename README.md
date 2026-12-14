@@ -4,7 +4,7 @@ Harper checks English spelling and grammar as an author types in a Bard field. S
 
 ## Requirements
 
-PHP 8.4 or later and Statamic 6.35 or later.
+PHP 8.4 or later and Statamic 6.43.2 or later.
 
 ## Installation
 
