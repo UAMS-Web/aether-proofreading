@@ -203,7 +203,9 @@ jobs:
   # only test that asserts entry text stays in the browser (docs/DECISIONS.md).
   browser:
     name: Browser test (proofreading)
-    runs-on: ubuntu-latest
+    # Not `ubuntu-latest`: the locked Playwright cannot install Chromium on Ubuntu 26.04. Move back
+    # when a Playwright update supports it.
+    runs-on: ubuntu-24.04
     # Budget kill-switch: see the RUN_REMOTE_CI note in the header.
     if: vars.RUN_REMOTE_CI != 'false'
     timeout-minutes: 20
