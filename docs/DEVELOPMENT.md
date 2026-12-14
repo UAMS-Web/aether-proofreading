@@ -89,6 +89,8 @@ The procedure above was measured on Windows 11 with PHP 8.4 for `statamic-multis
 
 ## Browser check for proofreading
 
+CI runs this test on every pull request: `bash scripts/browser-test.sh` builds the disposable site described below, with an editor password generated for the run, serves it on localhost and runs the test. The steps below are for a site set up by hand, and for the UAMS check, which CI does not run.
+
 In a disposable local Statamic site, create an entry with two empty Bard fields. In order, set `aether_proofreading: true` on the first and keep the default on the second. Turn off autosave for this fixture. Install the package and publish its assets. Provide the entry edit URL in `PROOFREADING_TEST_ENTRY` and the test editor's credentials in `PROOFREADING_TEST_EMAIL` and `PROOFREADING_TEST_PASSWORD`.
 
 From the add-on checkout, run `npx playwright install chromium` and `npm run test:browser`. To use an installed Google Chrome instead, set `PROOFREADING_TEST_CHANNEL=chrome`. The test types synthetic text into both fields, checks for a real suggestion and inspects the requests made during proofreading.
