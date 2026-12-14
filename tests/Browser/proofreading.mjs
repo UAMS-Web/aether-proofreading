@@ -47,7 +47,7 @@ test('only the opted-in Bard field requests the local checker, and text stays in
         await fields.nth(1).fill('The unchecked sentinel is is green.')
         // Wait beyond the debounce to make a mistaken opt-in visible.
         await page.waitForTimeout(800)
-        assert.equal(await panel.innerText(), '')
+        assert.equal(await panel.innerText(), 'broken on purpose')
         assert.deepEqual(harperAssetRequests, [])
 
         await fields.first().fill('The checked sentinel is is green.')
