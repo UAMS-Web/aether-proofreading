@@ -9,17 +9,17 @@
     "isEntry": true
   },
   "resources/js/cp.js": {
-    "file": "assets/cp-CNh4WnkJ.js",
+    "file": "assets/cp-DKxc3exR.js",
     "name": "cp",
     "src": "resources/js/cp.js",
     "isEntry": true,
     "assets": [
-      "assets/harper-worker-CKNuhptu.js"
+      "assets/harper-worker-gKtwVYMY.js"
     ]
   },
-  "_worker_assets/harper-worker-CKNuhptu.js": {
+  "_worker_assets/harper-worker-gKtwVYMY.js": {
     "src": "resources/js/harper-worker.js",
-    "file": "assets/harper-worker-CKNuhptu.js",
+    "file": "assets/harper-worker-gKtwVYMY.js",
     "assets": [
       "assets/harper_wasm_bg-BnO2gAsz.wasm"
     ],
