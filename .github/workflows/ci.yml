@@ -83,6 +83,9 @@ jobs:
       # through Testbench; neither needs a host application.
       changed-tests: true
       changed-tests-paths: tests/Unit tests/Integration
+      # Raises `statamic/cms` and its dependencies to the newest versions `composer.json` allows, in
+      # the runner only, then runs `composer stan` and `composer test`. `composer.lock` is untouched.
+      compatibility-highest: true
 
   # Not in the chain: the repository's decision log has an order a person can break by hand.
   decision-log:
